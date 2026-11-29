@@ -33,7 +33,7 @@
          not apply, but an advisory-carrying package should not ship. 4.7.2 is API-identical to
          4.7.0, so this is a version pin rather than a behavioural change. -->
     <PackageReference Include="System.Drawing.Common" Version="4.7.2" />
-    <PackageReference Include="System.Management" Version="10.0.2" />
+    <PackageReference Include="System.Management" Version="10.0.15" />
     <PackageReference Include="System.ServiceProcess.ServiceController" Version="9.0.0" />
   </ItemGroup>
 
